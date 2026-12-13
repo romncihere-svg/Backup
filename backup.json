@@ -1,28 +1,6 @@
 {
   "version": 1,
-  "exported_at": "2026-12-13T10:51:57.663045+00:00",
-  "count": 1,
-  "licenses": [
-    {
-      "license_id": "lic_a56137b303d9aa71",
-      "user_id": "1272218728108392603",
-      "key_hash": "68b4d85df514a68c49e62241e77cf2ba4625eea2a98e61d374d6ea8e06bba543",
-      "key_prefix": "LIC-8G6L",
-      "status": "active",
-      "ban_reason": null,
-      "is_permanent": false,
-      "started_at": "2026-12-06T18:42:46.511027",
-      "expires_at": "2026-12-07T18:42:46.511027",
-      "paused_at": null,
-      "remaining_seconds_on_pause": null,
-      "hwid_enabled": true,
-      "hwid_hash": null,
-      "discord_username": null,
-      "discord_avatar_url": null,
-      "discord_verified_at": null,
-      "created_by": "1272218728108392603",
-      "created_at": "2026-12-06T18:42:46.518459",
-      "updated_at": "2026-12-07T06:24:08.708025"
-    }
-  ]
+  "exported_at": "2026-12-13T10:51:58.348820+00:00",
+  "count": 0,
+  "licenses": []
 }
