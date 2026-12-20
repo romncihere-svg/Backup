@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "exported_at": "2026-12-13T10:52:40.309233+00:00",
+  "exported_at": "2026-12-20T10:56:10.050388+00:00",
   "count": 1,
   "licenses": [
     {
@@ -12,17 +12,17 @@
       "ban_reason": null,
       "is_permanent": false,
       "started_at": "2026-12-13T10:52:40.297783",
-      "expires_at": "2026-12-20T10:52:40.297783",
+      "expires_at": "2026-12-27T10:56:09.708504",
       "paused_at": null,
       "remaining_seconds_on_pause": null,
       "hwid_enabled": true,
-      "hwid_hash": null,
+      "hwid_hash": "17909a1bc6a9bdf597d3830f816eefcfb8562bc3ea4021a2ff31803c71284965",
       "discord_username": null,
       "discord_avatar_url": null,
       "discord_verified_at": null,
       "created_by": "romncihere@gmail.com",
       "created_at": "2026-12-13T10:52:40.299910",
-      "updated_at": "2026-12-13T10:52:40.299920"
+      "updated_at": "2026-12-20T10:56:09.716399"
     }
   ]
 }
