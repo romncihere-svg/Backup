@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "exported_at": "2026-12-25T11:50:23.241972+00:00",
-  "count": 2,
+  "exported_at": "2026-12-25T12:44:42.027393+00:00",
+  "count": 1,
   "licenses": [
     {
       "license_id": "lic_dfe6631bf4f24d9c",
@@ -23,27 +23,6 @@
       "created_by": "reseller:res_1fcbd27e62b04453",
       "created_at": "2026-12-25T09:39:39.834077",
       "updated_at": "2026-12-25T09:39:49.111382"
-    },
-    {
-      "license_id": "lic_7c8e39d5acaf46a9",
-      "user_id": "1571482321381490779",
-      "key_hash": "56cdabb4b2617b297d944ae08aac13aa13a67e41e9b2d31908f8e480e94ad205",
-      "key_prefix": "LIC-24Y7",
-      "status": "active",
-      "ban_reason": null,
-      "is_permanent": false,
-      "started_at": "2026-12-25T11:50:23.220280",
-      "expires_at": "2027-01-01T11:50:23.220280",
-      "paused_at": null,
-      "remaining_seconds_on_pause": null,
-      "hwid_enabled": true,
-      "hwid_hash": null,
-      "discord_username": null,
-      "discord_avatar_url": null,
-      "discord_verified_at": null,
-      "created_by": "romncihere@gmail.com",
-      "created_at": "2026-12-25T11:50:23.222441",
-      "updated_at": "2026-12-25T11:50:23.222452"
     }
   ]
 }
