@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "exported_at": "2026-12-25T09:19:46.291474+00:00",
-  "count": 4,
+  "exported_at": "2026-12-25T09:19:46.415367+00:00",
+  "count": 3,
   "licenses": [
     {
       "license_id": "lic_25cf4f10282b6d4a",
@@ -44,27 +44,6 @@
       "created_by": "1272218728108392603",
       "created_at": "2026-12-20T17:31:55.072167",
       "updated_at": "2026-12-20T17:32:22.631313"
-    },
-    {
-      "license_id": "lic_2ca374d719f3470e",
-      "user_id": "1272218728108392603",
-      "key_hash": "bbe8b0ad016ef744f3f154f8b6475e05b3965e8a515a5f33b6c98d5ded7721d0",
-      "key_prefix": "LIC-TWYZ",
-      "status": "active",
-      "ban_reason": null,
-      "is_permanent": false,
-      "started_at": "2026-12-25T09:03:24.172652",
-      "expires_at": "2027-01-24T09:03:24.172652",
-      "paused_at": null,
-      "remaining_seconds_on_pause": null,
-      "hwid_enabled": true,
-      "hwid_hash": null,
-      "discord_username": null,
-      "discord_avatar_url": null,
-      "discord_verified_at": null,
-      "created_by": "reseller:res_1fcbd27e62b04453",
-      "created_at": "2026-12-25T09:03:24.178696",
-      "updated_at": "2026-12-25T09:03:24.178714"
     },
     {
       "license_id": "lic_befafc82dc81ec55",
