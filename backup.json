@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "exported_at": "2026-12-25T09:19:42.908318+00:00",
-  "count": 5,
+  "exported_at": "2026-12-25T09:19:46.291474+00:00",
+  "count": 4,
   "licenses": [
     {
       "license_id": "lic_25cf4f10282b6d4a",
@@ -65,27 +65,6 @@
       "created_by": "reseller:res_1fcbd27e62b04453",
       "created_at": "2026-12-25T09:03:24.178696",
       "updated_at": "2026-12-25T09:03:24.178714"
-    },
-    {
-      "license_id": "lic_95a0fc5ba1515339",
-      "user_id": "app_6ef6da65dd6f48eb:1386163843713208413",
-      "key_hash": "ef123210a6d4c67aac56d4d10bf095ea7a2c4176b1e3ba65ab3c8a88395ce6f4",
-      "key_prefix": "LIC-24AY",
-      "status": "active",
-      "ban_reason": null,
-      "is_permanent": false,
-      "started_at": "2026-12-25T09:16:44.281951",
-      "expires_at": "2027-01-24T09:16:44.281951",
-      "paused_at": null,
-      "remaining_seconds_on_pause": null,
-      "hwid_enabled": true,
-      "hwid_hash": null,
-      "discord_username": null,
-      "discord_avatar_url": null,
-      "discord_verified_at": null,
-      "created_by": "reseller:res_1fcbd27e62b04453",
-      "created_at": "2026-12-25T09:16:44.296824",
-      "updated_at": "2026-12-25T09:16:44.296844"
     },
     {
       "license_id": "lic_befafc82dc81ec55",
