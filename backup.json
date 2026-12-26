@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "exported_at": "2026-12-26T11:19:15.457535+00:00",
-  "count": 3,
+  "exported_at": "2026-12-26T14:59:22.056178+00:00",
+  "count": 4,
   "licenses": [
     {
       "license_id": "lic_6a639afb7d667668",
@@ -25,27 +25,6 @@
       "updated_at": "2026-12-25T15:53:35.926776"
     },
     {
-      "license_id": "lic_55de8474407497ae",
-      "user_id": "1272218728108392603",
-      "key_hash": "b87f65c8e20ab8af6ac8f6a19c102184886474fe461c6949c63879a0127668a0",
-      "key_prefix": "LIC-CQZ4",
-      "status": "active",
-      "ban_reason": null,
-      "is_permanent": false,
-      "started_at": "2026-12-25T16:04:49.203503",
-      "expires_at": "2027-01-01T16:04:49.203503",
-      "paused_at": null,
-      "remaining_seconds_on_pause": null,
-      "hwid_enabled": true,
-      "hwid_hash": "17909a1bc6a9bdf597d3830f816eefcfb8562bc3ea4021a2ff31803c71284965",
-      "discord_username": null,
-      "discord_avatar_url": null,
-      "discord_verified_at": null,
-      "created_by": "romncihere@gmail.com",
-      "created_at": "2026-12-25T16:04:49.205910",
-      "updated_at": "2026-12-25T16:04:55.675346"
-    },
-    {
       "license_id": "lic_a8fb69578ff72877",
       "user_id": "1431532519454539859",
       "key_hash": "86933d70e5fbfe0ac6494557387f608764e1b0f80f328595addb06e8878e6a52",
@@ -65,6 +44,48 @@
       "created_by": "romncihere@gmail.com",
       "created_at": "2026-12-26T11:19:15.110796",
       "updated_at": "2026-12-26T11:19:15.110814"
+    },
+    {
+      "license_id": "lic_da5a211eac7d1054",
+      "user_id": "res_1fcbd27e62b04453:1431532519454539859",
+      "key_hash": "71a6623a9545cb5bea06855ffac10529cb73776a9e2a5f77dce8cba60f8e7de7",
+      "key_prefix": "LIC-7V4W",
+      "status": "active",
+      "ban_reason": null,
+      "is_permanent": false,
+      "started_at": "2026-12-26T11:19:46.713394",
+      "expires_at": "2027-01-25T11:19:46.713394",
+      "paused_at": null,
+      "remaining_seconds_on_pause": null,
+      "hwid_enabled": true,
+      "hwid_hash": null,
+      "discord_username": null,
+      "discord_avatar_url": null,
+      "discord_verified_at": null,
+      "created_by": "reseller:res_1fcbd27e62b04453",
+      "created_at": "2026-12-26T11:19:46.714300",
+      "updated_at": "2026-12-26T11:19:46.714305"
+    },
+    {
+      "license_id": "lic_50b70dcc3cd66638",
+      "user_id": "app_6ef6da65dd6f48eb:1431532519454539859",
+      "key_hash": "a27ab6cb3cdbfed7c61dcaf01cba9b7eddd5ad67922558e7fa8bd2b8041c1d85",
+      "key_prefix": "LIC-YQ7H",
+      "status": "active",
+      "ban_reason": null,
+      "is_permanent": false,
+      "started_at": "2026-12-26T11:29:42.689696",
+      "expires_at": "2027-01-25T11:29:42.689696",
+      "paused_at": null,
+      "remaining_seconds_on_pause": null,
+      "hwid_enabled": true,
+      "hwid_hash": "17909a1bc6a9bdf597d3830f816eefcfb8562bc3ea4021a2ff31803c71284965",
+      "discord_username": null,
+      "discord_avatar_url": null,
+      "discord_verified_at": null,
+      "created_by": "reseller:res_1fcbd27e62b04453",
+      "created_at": "2026-12-26T11:29:42.690998",
+      "updated_at": "2026-12-26T11:29:59.541604"
     }
   ]
 }
