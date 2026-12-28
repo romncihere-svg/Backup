@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "exported_at": "2026-12-28T22:26:26.068491+00:00",
+  "exported_at": "2026-12-28T22:26:29.037741+00:00",
   "count": 7,
   "licenses": [
     {
@@ -92,13 +92,13 @@
       "user_id": "1272218728108392603",
       "key_hash": "df805b853187e649baea828ee0f9056bf802ad6ae6f40eb89e13bfa1d72b1737",
       "key_prefix": "LIC-YGL6",
-      "status": "paused",
+      "status": "active",
       "ban_reason": null,
       "is_permanent": false,
       "started_at": "2026-12-26T14:59:23.913836",
-      "expires_at": "2027-01-02T14:59:23.913836",
-      "paused_at": "2026-12-28T22:26:26.035244",
-      "remaining_seconds_on_pause": 405177,
+      "expires_at": "2027-01-02T14:59:25.882815",
+      "paused_at": null,
+      "remaining_seconds_on_pause": null,
       "hwid_enabled": true,
       "hwid_hash": "17909a1bc6a9bdf597d3830f816eefcfb8562bc3ea4021a2ff31803c71284965",
       "discord_username": null,
@@ -106,7 +106,7 @@
       "discord_verified_at": null,
       "created_by": "romncihere@gmail.com",
       "created_at": "2026-12-26T14:59:23.915953",
-      "updated_at": "2026-12-28T22:26:26.046286"
+      "updated_at": "2026-12-28T22:26:28.885242"
     },
     {
       "license_id": "lic_ff99b9140aecb124",
