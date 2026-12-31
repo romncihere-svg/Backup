@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "exported_at": "2026-12-31T16:44:22.552785+00:00",
+  "exported_at": "2026-12-31T17:03:31.269001+00:00",
   "count": 7,
   "licenses": [
     {
@@ -8,13 +8,13 @@
       "user_id": "1571482321381490779",
       "key_hash": "cea80a0e8fb0acbbc62f6f408d6a7f34a679f87c6ea7e542c79680eb0354de5a",
       "key_prefix": "LIC-39QC",
-      "status": "paused",
+      "status": "active",
       "ban_reason": null,
       "is_permanent": false,
       "started_at": "2026-12-25T12:48:32.212787",
-      "expires_at": "2027-01-09T12:48:32.212787",
-      "paused_at": "2026-12-28T22:26:53.202497",
-      "remaining_seconds_on_pause": 1002099,
+      "expires_at": "2027-01-12T07:25:10.235656",
+      "paused_at": null,
+      "remaining_seconds_on_pause": null,
       "hwid_enabled": true,
       "hwid_hash": "030ab10ebe2be6542473a199fa041ffe55065c34e09c232ef38bcfd66f0c09d5",
       "discord_username": null,
@@ -22,7 +22,7 @@
       "discord_verified_at": null,
       "created_by": "romncihere@gmail.com",
       "created_at": "2026-12-25T12:48:32.214241",
-      "updated_at": "2026-12-28T22:26:53.205564"
+      "updated_at": "2026-12-31T17:03:31.239638"
     },
     {
       "license_id": "lic_a8fb69578ff72877",
@@ -142,13 +142,13 @@
       "paused_at": null,
       "remaining_seconds_on_pause": null,
       "hwid_enabled": true,
-      "hwid_hash": null,
+      "hwid_hash": "17909a1bc6a9bdf597d3830f816eefcfb8562bc3ea4021a2ff31803c71284965",
       "discord_username": null,
       "discord_avatar_url": null,
       "discord_verified_at": null,
       "created_by": "romncihere@gmail.com",
       "created_at": "2026-12-31T16:44:22.540034",
-      "updated_at": "2026-12-31T16:44:22.540046"
+      "updated_at": "2026-12-31T16:44:53.528069"
     }
   ]
 }
